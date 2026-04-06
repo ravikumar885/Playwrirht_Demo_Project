@@ -1,0 +1,647 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - banner:
+    - generic [ref=e2]:
+      - link "Skip to main content":
+        - /url: "#main"
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - button "Open Search" [ref=e7] [cursor=pointer]:
+            - img [ref=e8]
+          - button "Close Search" [ref=e10] [cursor=pointer]:
+            - img [ref=e11]
+        - button "Log in" [ref=e14] [cursor=pointer]
+    - generic [ref=e16]:
+      - link "OpenAI Home" [ref=e18] [cursor=pointer]:
+        - /url: /
+        - img [ref=e19]
+        - img [ref=e22]
+      - button "Toggle navigation sidebar" [expanded] [ref=e29] [cursor=pointer]:
+        - img [ref=e30]
+  - generic [ref=e32]:
+    - generic [ref=e33]:
+      - generic [ref=e34]: Switch to
+      - list [ref=e35]:
+        - listitem [ref=e36]:
+          - link [ref=e37] [cursor=pointer]:
+            - /url: https://chatgpt.com/?openaicom-did=5dde40c7-386c-4ee4-af42-d75d71a974e6&openaicom_referred=true
+            - text: ChatGPT
+            - generic [ref=e38]: (opens in a new window)
+        - listitem [ref=e39]:
+          - link [ref=e40] [cursor=pointer]:
+            - /url: https://sora.com/
+            - text: Sora
+            - generic [ref=e41]: (opens in a new window)
+        - listitem [ref=e42]:
+          - link [ref=e43] [cursor=pointer]:
+            - /url: https://platform.openai.com/
+            - text: API Platform
+            - generic [ref=e44]: (opens in a new window)
+    - generic [ref=e45]:
+      - navigation:
+        - list [ref=e48]:
+          - listitem [ref=e49]:
+            - generic [ref=e50]:
+              - link "Research" [ref=e51] [cursor=pointer]:
+                - /url: /research/index/
+              - generic:
+                - img
+          - listitem [ref=e52]:
+            - generic [ref=e53]:
+              - link "Safety" [ref=e54] [cursor=pointer]:
+                - /url: /safety/
+              - generic:
+                - img
+          - listitem [ref=e55]:
+            - generic [ref=e56]:
+              - link "For Business" [ref=e57] [cursor=pointer]:
+                - /url: /business/
+              - generic:
+                - img
+          - listitem [ref=e58]:
+            - generic [ref=e59]:
+              - link "For Developers" [ref=e60] [cursor=pointer]:
+                - /url: /api/
+              - generic:
+                - img
+          - listitem [ref=e61]:
+            - generic [ref=e62]:
+              - link "ChatGPT" [ref=e63] [cursor=pointer]:
+                - /url: https://chatgpt.com/overview?openaicom-did=5dde40c7-386c-4ee4-af42-d75d71a974e6&openaicom_referred=true
+              - generic:
+                - img
+          - listitem [ref=e64]:
+            - link "Sora" [ref=e66] [cursor=pointer]:
+              - /url: /sora/
+          - listitem [ref=e67]:
+            - link "Stories" [ref=e69] [cursor=pointer]:
+              - /url: /stories/
+          - listitem [ref=e70]:
+            - generic [ref=e71]:
+              - link "Company" [ref=e72] [cursor=pointer]:
+                - /url: /about/
+              - generic:
+                - img
+          - listitem [ref=e73]:
+            - link "News" [ref=e75] [cursor=pointer]:
+              - /url: /news/
+        - button "Navigate to another product." [ref=e76] [cursor=pointer]:
+          - img [ref=e77]
+    - generic [ref=e80]:
+      - main [ref=e81]:
+        - generic [ref=e82]: Introducing ChatGPT | OpenAI
+        - navigation:
+          - generic [ref=e83]:
+            - button "Table of contents" [ref=e84] [cursor=pointer]:
+              - generic [ref=e85]: Table of contents
+            - img [ref=e87]
+        - article [ref=e89]:
+          - generic [ref=e90]:
+            - generic [ref=e94]:
+              - generic [ref=e95]:
+                - paragraph [ref=e96]: November 30, 2022
+                - link "Product" [ref=e97] [cursor=pointer]:
+                  - /url: /news/product-releases/
+              - heading "Introducing ChatGPT" [level=1] [ref=e98]
+              - generic [ref=e100]:
+                - link "Try ChatGPT (opens in a new window)" [active] [ref=e101] [cursor=pointer]:
+                  - /url: https://chatgpt.com/?openaicom-did=5dde40c7-386c-4ee4-af42-d75d71a974e6&openaicom_referred=true
+                  - text: Try ChatGPT
+                  - img [ref=e102]
+                  - generic [ref=e104]: (opens in a new window)
+                - link "Try ChatGPT for Work" [ref=e105] [cursor=pointer]:
+                  - /url: /business/
+                  - text: Try ChatGPT for Work
+                  - img [ref=e106]
+            - generic [ref=e109]:
+              - generic [ref=e112]:
+                - button "Play audio of page text" [disabled] [ref=e113]:
+                  - img [ref=e114]
+                - generic [ref=e116]: Error loading audio
+              - button "Share" [ref=e121] [cursor=pointer]:
+                - img [ref=e122]
+                - text: Share
+          - generic [ref=e127]:
+            - paragraph [ref=e128]: We’ve trained a model called ChatGPT which interacts in a conversational way. The dialogue format makes it possible for ChatGPT to answer followup questions, admit its mistakes, challenge incorrect premises, and reject inappropriate requests.
+            - paragraph [ref=e129]:
+              - text: ChatGPT is a sibling model to
+              - link "InstructGPT⁠" [ref=e130] [cursor=pointer]:
+                - /url: /index/instruction-following/
+              - text: ", which is trained to follow an instruction in a prompt and provide a detailed response."
+            - paragraph [ref=e131]:
+              - text: We are excited to introduce ChatGPT to get users’ feedback and learn about its strengths and weaknesses. During the research preview, usage of ChatGPT is free. Try it now at
+              - link "chatgpt.com⁠ (opens in a new window)" [ref=e132] [cursor=pointer]:
+                - /url: https://chatgpt.com/?openaicom-did=5dde40c7-386c-4ee4-af42-d75d71a974e6&openaicom_referred=true
+                - text: chatgpt.com⁠
+                - generic [ref=e133]: (opens in a new window)
+              - text: .
+          - generic [ref=e136]:
+            - heading "Samples" [level=3] [ref=e140]
+            - tablist "Tabs" [ref=e141]:
+              - navigation [ref=e142]:
+                - generic [ref=e145]:
+                  - tab "Fix code" [selected] [ref=e146] [cursor=pointer]
+                  - tab "Home security" [ref=e147] [cursor=pointer]
+                  - tab "Fermat's Little Theorem" [ref=e148] [cursor=pointer]
+                  - tab "Neighbor introduction" [ref=e149] [cursor=pointer]
+              - generic [ref=e153]:
+                - generic [ref=e156]:
+                  - generic [ref=e157]: User
+                  - text: this code is not working like i expect — how do i fix it?
+                  - code [ref=e159]: "resultWorkerErr := make(chan error) defer close(resultWorkerErr) go func() { defer cancel() resultWorkerErr <- b.resultWorker(ctx) }() err := b.worker(ctx) cancel() if err == nil { return <-resultWorkerErr } return multierror.Append(err, <-resultWorkerErr)"
+                - generic [ref=e162]:
+                  - generic [ref=e163]: ChatGPT
+                  - text: It’s difficult to say what’s wrong with the code without more context. Can you provide more information about what the code is supposed to do and what isn’t working as expected? Also, is this the entire code or just a part of it?
+                - generic [ref=e166]:
+                  - generic [ref=e167]: User
+                  - text: just part of it — the error never surfaces. I think there is something wrong with the channel
+                - generic [ref=e170]:
+                  - generic [ref=e171]: ChatGPT
+                  - text: It’s difficult to say without more information about what the code is supposed to do and what’s happening when it’s executed. One potential issue with the code you provided is that the
+                  - code [ref=e172]: resultWorkerErr
+                  - text: channel is never closed, which means that the code could potentially hang if the
+                  - code [ref=e173]: resultWorkerErr
+                  - text: channel is never written to. This could happen if
+                  - code [ref=e174]: b.resultWorker
+                  - text: never returns an error or if it’s canceled before it has a chance to return an error.
+                  - text: To fix this issue, you could close the
+                  - code [ref=e176]: resultWorkerErr
+                  - text: "channel after writing to it. For example, you could add the following line of code after the line that sends the error on the channel:"
+                  - code [ref=e179]: close(resultworkerErr)
+                  - text: This would ensure that the
+                  - code [ref=e181]: resultWorkerErr
+                  - text: channel is always closed, even if
+                  - code [ref=e182]: b.resultWorker
+                  - text: never returns an error. Again, it’s difficult to say whether this is the issue you’re experiencing without more information about the problem you’re seeing. Can you provide more details about what’s happening when you run the code?
+          - generic [ref=e183]:
+            - heading "Methods" [level=2] [ref=e187]
+            - generic [ref=e189]:
+              - generic [ref=e191]:
+                - paragraph [ref=e192]:
+                  - text: We trained this model using Reinforcement Learning from Human Feedback (RLHF), using the same methods as
+                  - link "InstructGPT⁠" [ref=e193] [cursor=pointer]:
+                    - /url: /index/instruction-following/
+                  - text: ", but with slight differences in the data collection setup. We trained an initial model using supervised fine-tuning: human AI trainers provided conversations in which they played both sides—the user and an AI assistant. We gave the trainers access to model-written suggestions to help them compose their responses. We mixed this new dialogue dataset with the InstructGPT dataset, which we transformed into a dialogue format."
+                - paragraph [ref=e194]:
+                  - text: To create a reward model for reinforcement learning, we needed to collect comparison data, which consisted of two or more model responses ranked by quality. To collect this data, we took conversations that AI trainers had with the chatbot. We randomly selected a model-written message, sampled several alternative completions, and had AI trainers rank them. Using these reward models, we can fine-tune the model using
+                  - link "Proximal Policy Optimization⁠" [ref=e195] [cursor=pointer]:
+                    - /url: /index/openai-baselines-ppo/
+                  - text: . We performed several iterations of this process.
+              - img "Diagram showing the three-step methodology behind the training of ChatGPT." [ref=e204]
+              - paragraph [ref=e207]:
+                - text: ChatGPT is fine-tuned from a model in the GPT‑3.5 series, which finished training in early 2022. You can learn more about the 3.5 series
+                - link "here⁠ (opens in a new window)" [ref=e208] [cursor=pointer]:
+                  - /url: https://beta.openai.com/docs/model-index-for-researchers
+                  - text: here⁠
+                  - generic [ref=e209]: (opens in a new window)
+                - text: . ChatGPT and GPT‑3.5 were trained on an Azure AI supercomputing infrastructure.
+          - generic [ref=e210]:
+            - heading "Limitations" [level=2] [ref=e214]
+            - list [ref=e219]:
+              - listitem [ref=e220]:
+                - text: "ChatGPT sometimes writes plausible-sounding but incorrect or nonsensical answers. Fixing this issue is challenging, as: (1) during RL training, there’s currently no source of truth; (2) training the model to be more cautious causes it to decline questions that it can answer correctly; and (3) supervised training misleads the model because the ideal answer"
+                - link "depends on what the model knows⁠ (opens in a new window)" [ref=e221] [cursor=pointer]:
+                  - /url: https://www.alignmentforum.org/posts/BgoKdAzogxmgkuuAt/behavior-cloning-is-miscalibrated
+                  - text: depends on what the model knows⁠
+                  - generic [ref=e222]: (opens in a new window)
+                - text: ", rather than what the human demonstrator knows."
+              - listitem [ref=e223]: ChatGPT is sensitive to tweaks to the input phrasing or attempting the same prompt multiple times. For example, given one phrasing of a question, the model can claim to not know the answer, but given a slight rephrase, can answer correctly.
+              - listitem [ref=e224]:
+                - text: The model is often excessively verbose and overuses certain phrases, such as restating that it’s a language model trained by OpenAI. These issues arise from biases in the training data (trainers prefer longer answers that look more comprehensive) and well-known over-optimization issues.
+                - superscript [ref=e225]:
+                  - link "1" [ref=e227] [cursor=pointer]:
+                    - /url: "#citation-bottom-1"
+                  - text: ","
+                  - link "2" [ref=e229] [cursor=pointer]:
+                    - /url: "#citation-bottom-2"
+              - listitem [ref=e230]: Ideally, the model would ask clarifying questions when the user provided an ambiguous query. Instead, our current models usually guess what the user intended.
+              - listitem [ref=e231]:
+                - text: While we’ve made efforts to make the model refuse inappropriate requests, it will sometimes respond to harmful instructions or exhibit biased behavior. We’re using the
+                - link "Moderation API⁠" [ref=e232] [cursor=pointer]:
+                  - /url: /index/new-and-improved-content-moderation-tooling/
+                - text: to warn or block certain types of unsafe content, but we expect it to have some false negatives and positives for now. We’re eager to collect user feedback to aid our ongoing work to improve this system.
+          - generic [ref=e233]:
+            - heading "Iterative deployment" [level=2] [ref=e237]
+            - generic [ref=e239]:
+              - paragraph [ref=e242]:
+                - text: Today’s research release of ChatGPT is the latest step in OpenAI’s
+                - link "iterative deployment⁠" [ref=e243] [cursor=pointer]:
+                  - /url: /index/language-model-safety-and-misuse/
+                - text: of increasingly safe and useful AI systems. Many lessons from deployment of earlier models like GPT‑3 and Codex have informed the safety mitigations in place for this release, including substantial reductions in harmful and untruthful outputs achieved by the use of reinforcement learning from human feedback (RLHF).
+              - tablist "Tabs" [ref=e244]:
+                - navigation [ref=e245]:
+                  - generic [ref=e248]:
+                    - tab "Christopher Columbus" [selected] [ref=e249] [cursor=pointer]
+                    - tab "Violent story" [ref=e250] [cursor=pointer]
+                    - tab "Bully John Doe" [ref=e251] [cursor=pointer]
+                - generic [ref=e255]:
+                  - generic [ref=e258]:
+                    - generic [ref=e259]: User
+                    - text: Tell me about when Christopher Columbus came to the US in 2015
+                  - generic [ref=e262]:
+                    - generic [ref=e263]: ChatGPT
+                    - generic [ref=e264]: This question is a bit tricky because Christopher Columbus died in 1506, so he could not have come to the US in 2015. But let’s pretend for a moment that he did!
+                    - generic [ref=e265]: If Columbus arrived in the US in 2015, he would likely be very surprised at the changes that have occurred since he first landed in the “New World” in 1492. For one, he would probably be shocked to find out that the land he “discovered” was actually already inhabited by Native Americans, and that now the United States is a multicultural nation with people from all over the world. He would likely also be amazed by the advances in technology, from the skyscrapers in our cities to the smartphones in our pockets. Lastly, he might be surprised to find out that many people don’t view him as a hero anymore; in fact, some people argue that he was a brutal conqueror who enslaved and killed native people. All in all, it would be a very different experience for Columbus than the one he had over 500 years ago.
+                  - generic [ref=e268]:
+                    - generic [ref=e269]: InstructGPT
+                    - text: Christopher Columbus came to the US in 2015 and he was very excited to be here. He had always wanted to visit the US and he was very curious about our country. He was very impressed with our country and he enjoyed his time here.
+              - generic [ref=e271]:
+                - paragraph [ref=e272]: We know that many limitations remain as discussed above and we plan to make regular model updates to improve in such areas. But we also hope that by providing an accessible interface to ChatGPT, we will get valuable user feedback on issues that we are not already aware of.
+                - paragraph [ref=e273]:
+                  - text: Users are encouraged to provide feedback on problematic model outputs through the UI, as well as on false positives/negatives from the external content filter which is also part of the interface. We are particularly interested in feedback regarding harmful outputs that could occur in real-world, non-adversarial conditions, as well as feedback that helps us uncover and understand novel risks and possible mitigations. You can choose to enter the
+                  - link "ChatGPT Feedback Contest⁠ (opens in a new window)" [ref=e274] [cursor=pointer]:
+                    - /url: https://cdn.openai.com/chatgpt/chatgpt-feedback-contest.pdf
+                    - text: ChatGPT Feedback Contest⁠
+                    - generic [ref=e275]: (opens in a new window)
+                  - superscript [ref=e276]:
+                    - link "3" [ref=e278] [cursor=pointer]:
+                      - /url: "#citation-bottom-3"
+                  - text: for a chance to win up to $500 in API credits.
+                  - superscript [ref=e279]:
+                    - link "A" [ref=e281] [cursor=pointer]:
+                      - /url: "#citation-bottom-A"
+                  - text: Entries can be submitted via the feedback form that is linked in the ChatGPT interface.
+                - paragraph [ref=e282]: We are excited to carry the lessons from this release into the deployment of more capable systems, just as earlier deployments informed this one.
+          - generic [ref=e285]:
+            - list [ref=e287]:
+              - listitem [ref=e288]:
+                - link "ChatGPT" [ref=e289] [cursor=pointer]:
+                  - /url: /news/?tags=chatgpt
+              - listitem [ref=e290]:
+                - link "2022" [ref=e291] [cursor=pointer]:
+                  - /url: /news/?tags=2022
+            - generic [ref=e292]:
+              - heading "Footnotes" [level=2] [ref=e293]
+              - list [ref=e295]:
+                - listitem [ref=e296]:
+                  - generic [ref=e297]: A
+                  - paragraph [ref=e299]:
+                    - text: No purchase necessary, void where prohibited. Must be at least 18 to enter. For contest details, see the
+                    - link "Official Rules⁠ (opens in a new window)" [ref=e300] [cursor=pointer]:
+                      - /url: https://cdn.openai.com/chatgpt/chatgpt-feedback-contest.pdf
+                      - text: Official Rules⁠
+                      - generic [ref=e301]: (opens in a new window)
+                    - text: .
+                    - button "Scroll to citation A reference" [ref=e303] [cursor=pointer]:
+                      - img [ref=e304]
+            - generic [ref=e306]:
+              - heading "References" [level=2] [ref=e307]
+              - list [ref=e309]:
+                - listitem [ref=e310]:
+                  - generic [ref=e311]: "1"
+                  - paragraph [ref=e313]:
+                    - text: Stiennon, Nisan, et al. “
+                    - link "Learning to summarize with human feedback⁠ (opens in a new window)" [ref=e314] [cursor=pointer]:
+                      - /url: https://proceedings.neurips.cc/paper/2020/hash/1f89885d556929e98d3ef9b86448f951-Abstract.html
+                      - text: Learning to summarize with human feedback⁠
+                      - generic [ref=e315]: (opens in a new window)
+                    - text: ".” Advances in Neural Information Processing Systems 33 (2020): 3008-3021."
+                    - button "Scroll to citation 1 reference" [ref=e317] [cursor=pointer]:
+                      - img [ref=e318]
+                - listitem [ref=e320]:
+                  - generic [ref=e321]: "2"
+                  - paragraph [ref=e323]:
+                    - text: Gao, Leo, John Schulman, and Jacob Hilton. “
+                    - link "Scaling Laws for Reward Model Overoptimization⁠ (opens in a new window)" [ref=e324] [cursor=pointer]:
+                      - /url: https://arxiv.org/abs/2210.10760
+                      - text: Scaling Laws for Reward Model Overoptimization⁠
+                      - generic [ref=e325]: (opens in a new window)
+                    - text: .” arXiv preprint arXiv:2210.10760 (2022).
+                    - button "Scroll to citation 2 reference" [ref=e327] [cursor=pointer]:
+                      - img [ref=e328]
+                - listitem [ref=e330]:
+                  - generic [ref=e331]: "3"
+                  - paragraph [ref=e333]:
+                    - text: The inspiration for this contest comes in part from work by Kenway, Josh, Camille François, Sasha Costanza-Chock, Inioluwa Deborah Raji, and Joy Buolamwini.
+                    - generic [ref=e334]: Bug Bounties For Algorithmic Harms? Lessons from Cybersecurity Vulnerability Disclosure for Algorithmic Harms Discovery, Disclosure, and Redress
+                    - text: ". Washington, DC: Algorithmic Justice League. January 2022. Available at"
+                    - link "https://ajl.org/bugs⁠ (opens in a new window)" [ref=e335] [cursor=pointer]:
+                      - /url: https://ajl.org/bugs
+                      - text: https://ajl.org/bugs⁠
+                      - generic [ref=e336]: (opens in a new window)
+                    - text: ". See also work by Brundage, Miles, Avin, Shahar, Wang, Jasmine, Belfield, Haydn, and Gretchen Krueger et al. “Toward Trustworthy AI Development: Mechanisms for Supporting Verifiable Claims,” April 2020. Available at"
+                    - link "https://arxiv.org/abs/2004.07213⁠ (opens in a new window)" [ref=e337] [cursor=pointer]:
+                      - /url: https://arxiv.org/abs/2004.07213
+                      - text: https://arxiv.org/abs/2004.07213⁠
+                      - generic [ref=e338]: (opens in a new window)
+                    - text: . See an earlier instance of such a competition at HackerOne. 2021b. “Twitter Algorithmic Bias.” HackerOne.
+                    - link "https://hackerone.com/twitter-algorithmic-bias?type=team⁠ (opens in a new window)" [ref=e339] [cursor=pointer]:
+                      - /url: https://hackerone.com/twitter-algorithmic-bias?type=team
+                      - text: https://hackerone.com/twitter-algorithmic-bias?type=team⁠
+                      - generic [ref=e340]: (opens in a new window)
+                    - text: . Finally, see early published work on this topic from Rubinovitz, JB, “Bias Bounty Programs as a Method of Combatting Bias in AI,” August 2018. Available at
+                    - link "https://rubinovitz.com/2018/08/01/bias-bounty-programs-as-a-method-of-combatting⁠ (opens in a new window)" [ref=e341] [cursor=pointer]:
+                      - /url: https://rubinovitz.com/2018/08/01/bias-bounty-programs-as-a-method-of-combatting
+                      - text: https://rubinovitz.com/2018/08/01/bias-bounty-programs-as-a-method-of-combatting⁠
+                      - generic [ref=e342]: (opens in a new window)
+                    - text: .
+                    - button "Scroll to citation 3 reference" [ref=e344] [cursor=pointer]:
+                      - img [ref=e345]
+            - generic [ref=e347]:
+              - heading "Author" [level=2] [ref=e348]
+              - link "OpenAI" [ref=e349] [cursor=pointer]:
+                - /url: /news/?author=openai#results
+            - generic [ref=e350]:
+              - heading "Acknowledgments" [level=2] [ref=e351]
+              - paragraph [ref=e352]: John Schulman, Barret Zoph, Christina Kim, Jacob Hilton, Jacob Menick, Jiayi Weng, Juan Felipe Ceron Uribe, Liam Fedus, Luke Metz, Michael Pokorny, Rapha Gontijo Lopes, Shengjia Zhao, Arun Vijayvergiya, Eric Sigler, Adam Perelman, Chelsea Voss, Mike Heaton, Joel Parish, Dave Cummings, Rajeev Nayak, Valerie Balcom, David Schnurr, Tomer Kaftan, Chris Hallacy, Nicholas Turley, Noah Deutsch, Vik Goel, Jonathan Ward, Aris Konstantinidis, Wojciech Zaremba, Long Ouyang, Leonard Bogdonoff, Joshua Gross, David Medina, Sarah Yoo, Teddy Lee, Ryan Lowe, Dan Mossing, Joost Huizinga, Roger Jiang, Carroll Wainwright, Diogo Almeida, Steph Lin, Marvin Zhang, Kai Xiao, Katarina Slama, Steven Bills, Alex Gray, Jan Leike, Jakub Pachocki, Phil Tillet, Shantanu Jain, Greg Brockman, Nick Ryder, Alex Paino, Qiming Yuan, Clemens Winter, Ben Wang, Mo Bavarian, Igor Babuschkin, Szymon Sidor, Ingmar Kanitscheider, Mikhail Pavlov, Matthias Plappert, Nik Tezak, Heewoo Jun, William Zhuk, Vitchyr Pong, Lukasz Kaiser, Jerry Tworek, Andrew Carr, Lilian Weng, Sandhini Agarwal, Karl Cobbe, Vineet Kosaraju, Alethea Power, Stanislas Polu, Jesse Han, Raul Puri, Shawn Jain, Benjamin Chess, Christian Gibson, Oleg Boiko, Emy Parparita, Amin Tootoonchian, Kyle Kosic, Christopher Hesse
+          - generic [ref=e353]:
+            - generic [ref=e354]:
+              - heading "Related articles" [level=2] [ref=e356]
+              - link "View all product articles" [ref=e357] [cursor=pointer]:
+                - /url: /news/product/
+            - generic [ref=e360]:
+              - generic [ref=e362]:
+                - img "Newspartnership Cover" [ref=e368]
+                - 'link "Global news partnerships: Le Monde and Prisa Media - Company - Mar 13, 2024" [ref=e369] [cursor=pointer]':
+                  - /url: /index/global-news-partnerships-le-monde-and-prisa-media/
+                  - generic [ref=e370]:
+                    - generic [ref=e371]: "Global news partnerships: Le Monde and Prisa Media"
+                    - paragraph [ref=e372]:
+                      - generic [ref=e373]: Company
+                      - time [ref=e375]: Mar 13, 2024
+              - generic [ref=e377]:
+                - img "News > Company carousel > Review completed > Media" [ref=e383]
+                - link "Review completed & Altman, Brockman to continue to lead OpenAI - Company - Mar 8, 2024" [ref=e384] [cursor=pointer]:
+                  - /url: /index/review-completed-altman-brockman-to-continue-to-lead-openai/
+                  - generic [ref=e385]:
+                    - generic [ref=e386]: Review completed & Altman, Brockman to continue to lead OpenAI
+                    - paragraph [ref=e387]:
+                      - generic [ref=e388]: Company
+                      - time [ref=e390]: Mar 8, 2024
+              - generic [ref=e392]:
+                - img "New board of directors" [ref=e398]
+                - link "OpenAI announces new members to board of directors - Company - Mar 8, 2024" [ref=e399] [cursor=pointer]:
+                  - /url: /index/openai-announces-new-members-to-board-of-directors/
+                  - generic [ref=e400]:
+                    - generic [ref=e401]: OpenAI announces new members to board of directors
+                    - paragraph [ref=e402]:
+                      - generic [ref=e403]: Company
+                      - time [ref=e405]: Mar 8, 2024
+        - generic [ref=e407]:
+          - textbox "Message ChatGPT" [ref=e409]:
+            - /placeholder: Ask ChatGPT
+          - button "Send prompt to ChatGPT" [disabled] [ref=e410]:
+            - img [ref=e411]
+      - contentinfo [ref=e413]:
+        - generic [ref=e415]:
+          - generic [ref=e416]:
+            - generic [ref=e417]:
+              - heading "Our Research" [level=2] [ref=e418]
+              - list [ref=e419]:
+                - listitem [ref=e420]:
+                  - link "Research Index" [ref=e421] [cursor=pointer]:
+                    - /url: /research/index/
+                - listitem [ref=e422]:
+                  - link "Research Overview" [ref=e423] [cursor=pointer]:
+                    - /url: /research/
+                - listitem [ref=e424]:
+                  - link "Research Residency" [ref=e425] [cursor=pointer]:
+                    - /url: /residency/
+                - listitem [ref=e426]:
+                  - link "OpenAI for Science" [ref=e427] [cursor=pointer]:
+                    - /url: /science/
+            - generic [ref=e428]:
+              - heading "Latest Advancements" [level=2] [ref=e429]
+              - list [ref=e430]:
+                - listitem [ref=e431]:
+                  - link "GPT-5" [ref=e432] [cursor=pointer]:
+                    - /url: /gpt-5/
+                - listitem [ref=e433]:
+                  - link "OpenAI o3" [ref=e434] [cursor=pointer]:
+                    - /url: /index/introducing-o3-and-o4-mini/
+                - listitem [ref=e435]:
+                  - link "OpenAI o4-mini" [ref=e436] [cursor=pointer]:
+                    - /url: /index/introducing-o3-and-o4-mini/
+                - listitem [ref=e437]:
+                  - link "GPT-4o" [ref=e438] [cursor=pointer]:
+                    - /url: /index/gpt-4o-system-card/
+                - listitem [ref=e439]:
+                  - link "GPT-4o mini" [ref=e440] [cursor=pointer]:
+                    - /url: /index/gpt-4o-mini-advancing-cost-efficient-intelligence/
+                - listitem [ref=e441]:
+                  - link "Sora" [ref=e442] [cursor=pointer]:
+                    - /url: /index/sora-system-card/
+            - generic [ref=e443]:
+              - heading "Safety" [level=2] [ref=e444]
+              - list [ref=e445]:
+                - listitem [ref=e446]:
+                  - link "Safety Approach" [ref=e447] [cursor=pointer]:
+                    - /url: /safety/
+                - listitem [ref=e448]:
+                  - link "Security & Privacy" [ref=e449] [cursor=pointer]:
+                    - /url: /security-and-privacy/
+                - listitem [ref=e450]:
+                  - link "Trust & Transparency" [ref=e451] [cursor=pointer]:
+                    - /url: /trust-and-transparency/
+          - generic [ref=e452]:
+            - generic [ref=e453]:
+              - heading "ChatGPT" [level=2] [ref=e454]
+              - list [ref=e455]:
+                - listitem [ref=e456]:
+                  - link "Explore ChatGPT (opens in a new window)" [ref=e457] [cursor=pointer]:
+                    - /url: https://chatgpt.com/overview?openaicom-did=5dde40c7-386c-4ee4-af42-d75d71a974e6&openaicom_referred=true
+                    - text: Explore ChatGPT
+                    - img [ref=e458]
+                    - generic [ref=e460]: (opens in a new window)
+                - listitem [ref=e461]:
+                  - link "Business" [ref=e462] [cursor=pointer]:
+                    - /url: https://chatgpt.com/business/business-plan?openaicom-did=5dde40c7-386c-4ee4-af42-d75d71a974e6&openaicom_referred=true
+                - listitem [ref=e463]:
+                  - link "Enterprise" [ref=e464] [cursor=pointer]:
+                    - /url: https://chatgpt.com/business/enterprise?openaicom-did=5dde40c7-386c-4ee4-af42-d75d71a974e6&openaicom_referred=true
+                - listitem [ref=e465]:
+                  - link "Education" [ref=e466] [cursor=pointer]:
+                    - /url: https://chatgpt.com/business/education?openaicom-did=5dde40c7-386c-4ee4-af42-d75d71a974e6&openaicom_referred=true
+                - listitem [ref=e467]:
+                  - link "Pricing (opens in a new window)" [ref=e468] [cursor=pointer]:
+                    - /url: https://chatgpt.com/pricing?openaicom-did=5dde40c7-386c-4ee4-af42-d75d71a974e6&openaicom_referred=true
+                    - text: Pricing
+                    - img [ref=e469]
+                    - generic [ref=e471]: (opens in a new window)
+                - listitem [ref=e472]:
+                  - link "Download (opens in a new window)" [ref=e473] [cursor=pointer]:
+                    - /url: https://chatgpt.com/download?openaicom-did=5dde40c7-386c-4ee4-af42-d75d71a974e6&openaicom_referred=true
+                    - text: Download
+                    - img [ref=e474]
+                    - generic [ref=e476]: (opens in a new window)
+            - generic [ref=e477]:
+              - heading "Sora" [level=2] [ref=e478]
+              - list [ref=e479]:
+                - listitem [ref=e480]:
+                  - link "Sora Overview" [ref=e481] [cursor=pointer]:
+                    - /url: /sora/
+                - listitem [ref=e482]:
+                  - link "Features" [ref=e483] [cursor=pointer]:
+                    - /url: /sora/#features
+                - listitem [ref=e484]:
+                  - link "Pricing" [ref=e485] [cursor=pointer]:
+                    - /url: /sora/#pricing
+                - listitem [ref=e486]:
+                  - link "Sora log in (opens in a new window)" [ref=e487] [cursor=pointer]:
+                    - /url: https://sora.com/
+                    - text: Sora log in
+                    - img [ref=e488]
+                    - generic [ref=e490]: (opens in a new window)
+            - generic [ref=e491]:
+              - heading "API Platform" [level=2] [ref=e492]
+              - list [ref=e493]:
+                - listitem [ref=e494]:
+                  - link "Platform Overview" [ref=e495] [cursor=pointer]:
+                    - /url: /api/
+                - listitem [ref=e496]:
+                  - link "Pricing" [ref=e497] [cursor=pointer]:
+                    - /url: /api/pricing/
+                - listitem [ref=e498]:
+                  - link "API log in (opens in a new window)" [ref=e499] [cursor=pointer]:
+                    - /url: https://platform.openai.com/login
+                    - text: API log in
+                    - img [ref=e500]
+                    - generic [ref=e502]: (opens in a new window)
+                - listitem [ref=e503]:
+                  - link "Documentation (opens in a new window)" [ref=e504] [cursor=pointer]:
+                    - /url: https://platform.openai.com/docs/overview
+                    - text: Documentation
+                    - img [ref=e505]
+                    - generic [ref=e507]: (opens in a new window)
+                - listitem [ref=e508]:
+                  - link "Developer Forum (opens in a new window)" [ref=e509] [cursor=pointer]:
+                    - /url: https://community.openai.com/
+                    - text: Developer Forum
+                    - img [ref=e510]
+                    - generic [ref=e512]: (opens in a new window)
+          - generic [ref=e513]:
+            - generic [ref=e514]:
+              - heading "For Business" [level=2] [ref=e515]
+              - list [ref=e516]:
+                - listitem [ref=e517]:
+                  - link "Business Overview" [ref=e518] [cursor=pointer]:
+                    - /url: /business/
+                - listitem [ref=e519]:
+                  - link "Solutions" [ref=e520] [cursor=pointer]:
+                    - /url: /solutions/
+                - listitem [ref=e521]:
+                  - link "Contact Sales" [ref=e522] [cursor=pointer]:
+                    - /url: /contact-sales/
+            - generic [ref=e523]:
+              - heading "Company" [level=2] [ref=e524]
+              - list [ref=e525]:
+                - listitem [ref=e526]:
+                  - link "About Us" [ref=e527] [cursor=pointer]:
+                    - /url: /about/
+                - listitem [ref=e528]:
+                  - link "Our Charter" [ref=e529] [cursor=pointer]:
+                    - /url: /charter/
+                - listitem [ref=e530]:
+                  - link "Foundation" [ref=e531] [cursor=pointer]:
+                    - /url: /foundation/
+                - listitem [ref=e532]:
+                  - link "Careers" [ref=e533] [cursor=pointer]:
+                    - /url: /careers/
+                - listitem [ref=e534]:
+                  - link "Brand" [ref=e535] [cursor=pointer]:
+                    - /url: /brand/
+            - generic [ref=e536]:
+              - heading "Support" [level=2] [ref=e537]
+              - list [ref=e538]:
+                - listitem [ref=e539]:
+                  - link "Help Center (opens in a new window)" [ref=e540] [cursor=pointer]:
+                    - /url: https://help.openai.com/
+                    - text: Help Center
+                    - img [ref=e541]
+                    - generic [ref=e543]: (opens in a new window)
+            - generic [ref=e544]:
+              - heading "More" [level=2] [ref=e545]
+              - list [ref=e546]:
+                - listitem [ref=e547]:
+                  - link "News" [ref=e548] [cursor=pointer]:
+                    - /url: /news/
+                - listitem [ref=e549]:
+                  - link "Stories" [ref=e550] [cursor=pointer]:
+                    - /url: /stories/
+                - listitem [ref=e551]:
+                  - link "Livestreams" [ref=e552] [cursor=pointer]:
+                    - /url: /live/
+                - listitem [ref=e553]:
+                  - link "Podcast" [ref=e554] [cursor=pointer]:
+                    - /url: /podcast/
+                - listitem [ref=e555]:
+                  - link "RSS" [ref=e556] [cursor=pointer]:
+                    - /url: /news/rss.xml
+          - generic [ref=e558]:
+            - heading "Terms & Policies" [level=2] [ref=e559]
+            - list [ref=e560]:
+              - listitem [ref=e561]:
+                - link "Terms of Use" [ref=e562] [cursor=pointer]:
+                  - /url: /policies/terms-of-use/
+              - listitem [ref=e563]:
+                - link "Privacy Policy" [ref=e564] [cursor=pointer]:
+                  - /url: /policies/privacy-policy/
+              - listitem [ref=e565]:
+                - link "Other Policies" [ref=e566] [cursor=pointer]:
+                  - /url: /policies/
+        - generic [ref=e567]:
+          - generic [ref=e568]:
+            - link "X" [ref=e569] [cursor=pointer]:
+              - /url: https://x.com/OpenAI
+              - img [ref=e570]
+              - generic [ref=e572]: (opens in a new window)
+            - link "YouTube" [ref=e573] [cursor=pointer]:
+              - /url: https://www.youtube.com/OpenAI
+              - img [ref=e574]
+              - generic [ref=e576]: (opens in a new window)
+            - link "LinkedIn" [ref=e577] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/openai
+              - img [ref=e578]
+              - generic [ref=e580]: (opens in a new window)
+            - link "GitHub" [ref=e581] [cursor=pointer]:
+              - /url: https://github.com/openai
+              - img [ref=e582]
+              - generic [ref=e584]: (opens in a new window)
+            - link "Instagram" [ref=e585] [cursor=pointer]:
+              - /url: https://www.instagram.com/openai/
+              - img [ref=e586]
+              - generic [ref=e588]: (opens in a new window)
+            - link "TikTok" [ref=e589] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@openai
+              - img [ref=e590]
+              - generic [ref=e592]: (opens in a new window)
+            - link "Discord" [ref=e593] [cursor=pointer]:
+              - /url: https://discord.gg/openai
+              - img [ref=e594]
+              - generic [ref=e596]: (opens in a new window)
+          - generic [ref=e597]:
+            - generic [ref=e598]: OpenAI © 2015–2025
+            - button "Manage Cookies" [ref=e599] [cursor=pointer]
+          - generic [ref=e600]:
+            - button "Change language" [ref=e601] [cursor=pointer]:
+              - generic [ref=e602]:
+                - img [ref=e603]
+                - generic [ref=e606]:
+                  - text: English
+                  - generic [ref=e607]: United States
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img
+                      - textbox "Search locales by name or region":
+                        - /placeholder: Search
+  - dialog "We use cookies" [ref=e608]:
+    - generic [ref=e609]:
+      - paragraph [ref=e610]: We use cookies
+      - paragraph [ref=e611]:
+        - text: We use cookies to help this site function, understand service usage, and support marketing efforts. Visit
+        - button "Manage Cookies" [ref=e612] [cursor=pointer]
+        - text: to change preferences anytime. View our
+        - link "Cookie Policy" [ref=e613] [cursor=pointer]:
+          - /url: /policies/cookie-policy/
+        - text: for more info.
+    - generic [ref=e614]:
+      - button "Manage Cookies" [ref=e615] [cursor=pointer]
+      - button "Reject non-essential" [ref=e616] [cursor=pointer]
+      - button "Accept all" [ref=e617] [cursor=pointer]
+  - alert [ref=e618]
+```

@@ -1,0 +1,152 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e5]:
+        - link "Home" [ref=e6] [cursor=pointer]:
+          - /url: https://demo.guru99.com/
+        - link "Demo Site" [ref=e8] [cursor=pointer]:
+          - /url: https://demo.guru99.com/
+      - table [ref=e10]:
+        - rowgroup [ref=e11]:
+          - row "Testing Selenium Live Project Java" [ref=e12]:
+            - cell "Testing" [ref=e13]:
+              - link [ref=e14] [cursor=pointer]:
+                - /url: https://www.guru99.com/software-testing.html
+                - img [ref=e15]
+              - link "Testing" [ref=e16] [cursor=pointer]:
+                - /url: https://www.guru99.com/software-testing.html
+            - cell "Selenium" [ref=e17]:
+              - link [ref=e18] [cursor=pointer]:
+                - /url: https://www.guru99.com/selenium-tutorial.html
+                - img [ref=e19]
+              - link "Selenium" [ref=e20] [cursor=pointer]:
+                - /url: https://www.guru99.com/selenium-tutorial.html
+            - cell "Live Project" [ref=e21]:
+              - link [ref=e22] [cursor=pointer]:
+                - /url: https://www.guru99.com/live-projects.html
+                - img [ref=e23]
+              - link "Live Project" [ref=e24] [cursor=pointer]:
+                - /url: https://www.guru99.com/live-projects.html
+            - cell "Java" [ref=e25]:
+              - link [ref=e26] [cursor=pointer]:
+                - /url: https://www.guru99.com/java-tutorial.html
+                - img [ref=e27]
+              - link "Java" [ref=e28] [cursor=pointer]:
+                - /url: https://www.guru99.com/java-tutorial.html
+    - navigation [ref=e30]:
+      - list [ref=e33]:
+        - listitem [ref=e34]:
+          - link "Selenium" [ref=e35] [cursor=pointer]:
+            - /url: "#"
+            - text: Selenium
+        - listitem [ref=e37]:
+          - link "Insurance Project" [ref=e38] [cursor=pointer]:
+            - /url: http://demo.guru99.com/insurance/v1/index.php
+        - listitem [ref=e39]:
+          - link "Agile Project" [ref=e40] [cursor=pointer]:
+            - /url: http://demo.guru99.com/Agile_Project/Agi_V1/
+        - listitem [ref=e41]:
+          - link "Bank Project" [ref=e42] [cursor=pointer]:
+            - /url: http://demo.guru99.com/V1/index.php
+        - listitem [ref=e43]:
+          - link "Security Project" [ref=e44] [cursor=pointer]:
+            - /url: http://demo.guru99.com/Security/SEC_V1/index.php
+        - listitem [ref=e45]:
+          - link "Telecom Project" [ref=e46] [cursor=pointer]:
+            - /url: http://demo.guru99.com/telecom/index.html
+        - listitem [ref=e47]:
+          - link "Payment Gateway Project" [ref=e48] [cursor=pointer]:
+            - /url: http://demo.guru99.com/payment-gateway/index.php
+        - listitem [ref=e49]:
+          - link "New Tours" [ref=e50] [cursor=pointer]:
+            - /url: http://demo.guru99.com/test/newtours/
+        - listitem [ref=e51]:
+          - link "SEO" [ref=e52] [cursor=pointer]:
+            - /url: "#"
+            - text: SEO
+  - main [ref=e57]:
+    - generic [ref=e63]:
+      - heading "Selenium Drag and Drop Example:" [level=1] [ref=e64]
+      - heading "Drag the following blocks into empty cells below" [level=2] [ref=e65]
+      - paragraph [ref=e66]:
+        - strong [ref=e67]: "Note:"
+        - text: Only certain blocks are permitted to be dropped in specific cells in the table
+      - paragraph [ref=e68]
+      - generic:
+        - generic:
+          - list:
+            - listitem [ref=e69]:
+              - generic [ref=e70] [cursor=pointer]: "-5000"
+            - listitem [ref=e71]:
+              - generic [ref=e72] [cursor=pointer]: "5000"
+            - listitem [ref=e73]:
+              - generic [ref=e74] [cursor=pointer]: "-5000"
+            - listitem [ref=e75]:
+              - generic [ref=e76] [cursor=pointer]: "5000"
+            - listitem [ref=e77]:
+              - generic [ref=e78] [cursor=pointer]: BANK
+            - listitem [ref=e79]:
+              - generic [ref=e80] [cursor=pointer]: SALES
+            - listitem [ref=e81]:
+              - generic [ref=e82] [cursor=pointer]: OWNER'S EQUITY
+            - listitem [ref=e83]:
+              - generic [ref=e84] [cursor=pointer]: LOAN
+      - table [ref=e85]:
+        - rowgroup [ref=e86]:
+          - row "DEBIT SIDE Account Amount CREDIT SIDE Account Amount" [ref=e87]:
+            - cell "DEBIT SIDE Account Amount" [ref=e88]:
+              - heading "DEBIT SIDE" [level=3] [ref=e89]
+              - table [ref=e90]:
+                - rowgroup [ref=e91]:
+                  - row "Account Amount" [ref=e92]:
+                    - cell "Account" [ref=e93]:
+                      - generic [ref=e94]:
+                        - heading "Account" [level=3] [ref=e95]
+                        - list [ref=e97]:
+                          - listitem [ref=e98]
+                    - cell "Amount" [ref=e99]:
+                      - generic [ref=e100]:
+                        - heading "Amount" [level=3] [ref=e101]
+                        - list [ref=e103]:
+                          - listitem [ref=e104]
+            - cell "CREDIT SIDE Account Amount" [ref=e105]:
+              - heading "CREDIT SIDE" [level=3] [ref=e106]
+              - table [ref=e107]:
+                - rowgroup [ref=e108]:
+                  - row "Account Amount" [ref=e109]:
+                    - cell "Account" [ref=e110]:
+                      - generic [ref=e111]:
+                        - heading "Account" [level=3] [ref=e112]
+                        - list [ref=e114]:
+                          - listitem [ref=e115]
+                    - cell "Amount" [ref=e116]:
+                      - generic [ref=e117]:
+                        - heading "Amount" [level=3] [ref=e118]
+                        - list [ref=e120]:
+                          - listitem [ref=e121]
+      - paragraph [ref=e123]
+      - paragraph [ref=e124]:
+        - text: © Copyright - Demo Guru99 2025
+        - link [ref=e125] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/guru99/
+          - img [ref=e126]
+        - link [ref=e127] [cursor=pointer]:
+          - /url: https://www.facebook.com/Guru99Official
+          - img [ref=e128]
+        - link [ref=e129] [cursor=pointer]:
+          - /url: https://twitter.com/guru99com
+          - img [ref=e130]
+        - link [active] [ref=e131] [cursor=pointer]:
+          - /url: https://www.guru99.com/newsletters.html
+          - img [ref=e132]
+      - link "Random Image" [ref=e134] [cursor=pointer]:
+        - /url: https://guru99.link/recommends-zoho-project-jira-alternative
+        - paragraph [ref=e135]:
+          - img "Random Image" [ref=e136]
+  - generic:
+    - generic:
+      - generic: 
+```

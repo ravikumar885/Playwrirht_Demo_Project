@@ -1,0 +1,129 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - list [ref=e2]:
+    - listitem [ref=e3]:
+      - link "Home" [ref=e4] [cursor=pointer]:
+        - /url: /
+    - listitem [ref=e5]:
+      - link "Main Content" [ref=e6] [cursor=pointer]:
+        - /url: "#main"
+  - banner [ref=e7]:
+    - generic [ref=e8]:
+      - generic [ref=e9]:
+        - link "DWB" [ref=e10] [cursor=pointer]:
+          - /url: /
+          - text: DWB
+          - generic [ref=e11]: 
+        - text: 
+      - generic [ref=e12]:
+        - list [ref=e13]:
+          - listitem [ref=e14]:
+            - link [ref=e15] [cursor=pointer]:
+              - /url: /feed
+              - generic [ref=e16]: 
+          - listitem [ref=e17]:
+            - link [ref=e18] [cursor=pointer]:
+              - /url: //twitter.com/davidwalshblog
+              - generic [ref=e19]: 
+          - listitem [ref=e20]:
+            - link [ref=e21] [cursor=pointer]:
+              - /url: //facebook.com/davidwalshblog
+              - generic [ref=e22]: 
+          - listitem [ref=e23]:
+            - link [ref=e24] [cursor=pointer]:
+              - /url: //github.com/darkwing
+              - generic [ref=e25]: 
+          - listitem [ref=e26]:
+            - link [ref=e27] [cursor=pointer]:
+              - /url: //linkedin.com/in/davidjameswalsh
+              - generic [ref=e28]: 
+          - listitem: 
+        - generic [ref=e31]:
+          - generic [ref=e32]: Search
+          - generic [ref=e33]: 
+          - searchbox "Search" [ref=e34]
+  - generic [ref=e36]:
+    - strong [ref=e37]: "Popular:"
+    - list [ref=e38]:
+      - listitem [ref=e39]:
+        - link "JavaScript Promises" [ref=e40] [cursor=pointer]:
+          - /url: /promises
+      - listitem [ref=e41]:
+        - link "fetch API" [ref=e42] [cursor=pointer]:
+          - /url: /fetch
+      - listitem [ref=e43]:
+        - link "React.js" [ref=e44] [cursor=pointer]:
+          - /url: /tutorials/react
+      - listitem [ref=e45]:
+        - link "Cache API" [ref=e46] [cursor=pointer]:
+          - /url: /cache
+      - listitem [ref=e47]:
+        - link "ES6 Features" [ref=e48] [cursor=pointer]:
+          - /url: /es6-features
+      - listitem [ref=e49]:
+        - link "Node.js" [ref=e50] [cursor=pointer]:
+          - /url: /tutorials/nodejs
+      - listitem [ref=e51]:
+        - link "JavaScript" [ref=e52] [cursor=pointer]:
+          - /url: /tutorials/javascript
+      - listitem [ref=e53]:
+        - link "jQuery" [ref=e54] [cursor=pointer]:
+          - /url: /tutorials/jquery
+  - generic [ref=e56]:
+    - main [ref=e57]:
+      - generic [ref=e58]:
+        - 'heading "Demo: Multiple File Upload Input" [level=1] [ref=e59]'
+        - generic [ref=e60]:
+          - text: Read
+          - link "Multiple File Upload Input" [ref=e61] [cursor=pointer]:
+            - /url: https://davidwalsh.name/multiple-file-upload
+        - generic [ref=e62]:
+          - generic:
+            - link:
+              - /url: //twitter.com/share
+          - iframe [ref=e63]:
+            
+          - iframe [ref=e65]:
+            - table [ref=f1e5]:
+              - rowgroup [ref=f1e6]:
+                - row "Like 26 people like this. Sign Up to see what your friends like." [ref=f1e7]:
+                  - cell "Like 26 people like this. Sign Up to see what your friends like." [ref=f1e8]:
+                    - table [ref=f1e9]:
+                      - rowgroup [ref=f1e10]:
+                        - row "Like 26 people like this. Sign Up to see what your friends like." [ref=f1e11]:
+                          - cell "Like" [ref=f1e12]:
+                            - button "Like" [ref=f1e15] [cursor=pointer]:
+                              - generic [ref=f1e17]: Like
+                          - cell "26 people like this. Sign Up to see what your friends like." [ref=f1e20]:
+                            - generic [ref=f1e22]:
+                              - text: 26 people like this.
+                              - generic [ref=f1e23]:
+                                - link "Sign Up" [ref=f1e24] [cursor=pointer]:
+                                  - /url: /ad_campaign/landing.php?campaign_id=137675572948107&partner_id=davidwalsh.name&placement=like_plugin&extra_1=https%3A%2F%2Fdavidwalsh.name%2F&extra_2=IN
+                                - text: to see what your friends like.
+        - paragraph [ref=e66]: Description...
+        - paragraph [ref=e67]:
+          - strong [ref=e68]: "Upload Files:"
+          - button "Choose File" [active] [ref=e69]
+        - paragraph [ref=e70]:
+          - strong [ref=e71]: "Files You Selected:"
+        - list [ref=e72]:
+          - listitem [ref=e73]: No Files Selected
+      - paragraph [ref=e74]:
+        - text: "Back to:"
+        - link "Multiple File Upload Input" [ref=e75] [cursor=pointer]:
+          - /url: https://davidwalsh.name/multiple-file-upload
+    - generic [ref=e77]:
+      - generic [ref=e78]:
+        - link "ads via Carbon" [ref=e79] [cursor=pointer]:
+          - /url: https://srv.carbonads.net/ads/click/x/GTND427NCAADE53NCE7LYKQUCYSIC23UCK7D6Z3JCASD5KJEFTSIVKJKCKADK53IFTBD6K3ECAYD527EF67DLKJKC6SIK27YCASI6K3EHJNCLSIZ
+          - img "ads via Carbon" [ref=e80]
+        - link "Check out the latest remote job listings from the leading job board for designers, developers, and creative pros." [ref=e81] [cursor=pointer]:
+          - /url: https://srv.carbonads.net/ads/click/x/GTND427NCAADE53NCE7LYKQUCYSIC23UCK7D6Z3JCASD5KJEFTSIVKJKCKADK53IFTBD6K3ECAYD527EF67DLKJKC6SIK27YCASI6K3EHJNCLSIZ
+      - link "ads via Carbon" [ref=e82] [cursor=pointer]:
+        - /url: http://carbonads.net/?utm_source=davidwalshname&utm_medium=ad_via_link&utm_campaign=in_unit&utm_term=carbon
+  - iframe [ref=e83]:
+    
+```

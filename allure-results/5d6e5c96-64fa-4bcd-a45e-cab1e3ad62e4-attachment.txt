@@ -1,0 +1,60 @@
+Promise {
+  <pending>,
+  [Symbol(async_id_symbol)]: 12493,
+  [Symbol(trigger_async_id_symbol)]: 10949,
+  [Symbol(kResourceStore)]: undefined
+}
+Promise {
+  <pending>,
+  [Symbol(async_id_symbol)]: 12522,
+  [Symbol(trigger_async_id_symbol)]: 10949,
+  [Symbol(kResourceStore)]: undefined
+}
+Promise {
+  <pending>,
+  [Symbol(async_id_symbol)]: 12551,
+  [Symbol(trigger_async_id_symbol)]: 10949,
+  [Symbol(kResourceStore)]: undefined
+}
+Promise {
+  <pending>,
+  [Symbol(async_id_symbol)]: 12580,
+  [Symbol(trigger_async_id_symbol)]: 10949,
+  [Symbol(kResourceStore)]: undefined
+}
+Promise {
+  <pending>,
+  [Symbol(async_id_symbol)]: 12609,
+  [Symbol(trigger_async_id_symbol)]: 10949,
+  [Symbol(kResourceStore)]: undefined
+}
+Promise {
+  <pending>,
+  [Symbol(async_id_symbol)]: 12638,
+  [Symbol(trigger_async_id_symbol)]: 10949,
+  [Symbol(kResourceStore)]: undefined
+}
+Promise {
+  <pending>,
+  [Symbol(async_id_symbol)]: 12667,
+  [Symbol(trigger_async_id_symbol)]: 10949,
+  [Symbol(kResourceStore)]: undefined
+}
+Promise {
+  <pending>,
+  [Symbol(async_id_symbol)]: 12696,
+  [Symbol(trigger_async_id_symbol)]: 10949,
+  [Symbol(kResourceStore)]: undefined
+}
+Promise {
+  <pending>,
+  [Symbol(async_id_symbol)]: 12725,
+  [Symbol(trigger_async_id_symbol)]: 10949,
+  [Symbol(kResourceStore)]: undefined
+}
+Promise {
+  <pending>,
+  [Symbol(async_id_symbol)]: 12754,
+  [Symbol(trigger_async_id_symbol)]: 10949,
+  [Symbol(kResourceStore)]: undefined
+}
